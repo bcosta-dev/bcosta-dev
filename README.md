@@ -2,9 +2,9 @@
 
 **`Quality Assurance | Engenharia de Software`**
 
-Me chamo Bernardo e sou estudante de Engenharia de Software, com foco em Qualidade de Software (QA). Atualmente, estou aprofundando meus conhecimentos em testes manuais e automatizados, desenvolvimento de software e ferramentas de gerenciamento de testes.
+Me chamo Bernardo e sou estudante de Engenharia de Software, com foco em Qualidade de Software (QA).
 
-Desenvolvo projetos práticos envolvendo documentação de requisitos, elaboração e execução de casos de teste, identificação de defeitos e automação.
+Desenvolvo projetos práticos envolvendo documentação de requisitos, elaboração e execução de casos de teste, identificação de defeitos e automação. São 156 casos de teste documentados, 142 executados manualmente, 28 defeitos registrados e 124 testes automatizados.
 
 ---
 
@@ -62,16 +62,20 @@ Desenvolvo projetos práticos envolvendo documentação de requisitos, elaboraç
 
 ---
 
-### 📁 Projetos em Desenvolvimento
+### 📁 Projetos
 
-**Elo Bank — Plataforma Bancária Digital**
+**[Elo Bank — Plataforma Bancária Digital](https://github.com/bcosta-dev/EloBank)**
 
-Projeto de desenvolvimento e QA de uma plataforma bancária digital, com documentação de requisitos e planejamento de testes utilizando Jira e Zephyr.
+Projeto de desenvolvimento e QA de uma plataforma bancária digital, com documentação de requisitos e planejamento de testes utilizando Jira e Zephyr Essential. São 62 casos de teste documentados, 51 executados manualmente, 12 defeitos registrados e 38 testes automatizados.
 
-**Resolva — Sistema de Gestão de Chamados**
+**[Resolva — Sistema de Gestão de Chamados](https://github.com/bcosta-dev/resolva-qa-portfolio)**
 
-Projeto de desenvolvimento e QA de um sistema de chamados de TI, com requisitos, casos de teste e documentação.
+Projeto de desenvolvimento e QA de um sistema de chamados de TI, com requisitos, casos de teste e documentação. São 48 casos de teste documentados, 45 executados manualmente, 9 defeitos registrados e 62 testes automatizados.
+
+**[TaskFlow — Sistema de Gerenciamento de Tarefas](https://github.com/bcosta-dev/TaskFlow)**
+
+Projeto completo e documentado de gerenciamento de tarefas, com 21 casos de teste documentados e executados, 4 defeitos registrados e 24 testes automatizados com Java, JUnit 5 e Mockito.
 
 **ServeRest — Testes de API**
 
-Projeto de QA voltado ao estudo e à validação de APIs REST, com documentação de cenários de teste.
+Projeto de QA voltado à validação de APIs REST com Postman, com documentação de cenários de teste e 14 operações validadas.
