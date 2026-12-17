@@ -78,4 +78,4 @@ Projeto completo e documentado de gerenciamento de tarefas, com 21 casos de test
 
 **ServeRest — Testes de API**
 
-Projeto de QA voltado à validação de APIs REST com Postman, com documentação de cenários de teste e 14 operações validadas.
+Projeto de QA voltado à validação de APIs REST com Postman, com 25 casos de teste documentados e 14 operações de API validadas.
